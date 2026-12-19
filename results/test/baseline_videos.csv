@@ -1,0 +1,5 @@
+﻿video_id,true,performer,windows,window_acc,video_top,video_tag,confidence,result
+neon_04,neon,neon_04_person,44,0.455,neon,UNKNOWN,0.415,모름
+redred_03,redred,redred_03_person,37,0.216,bad,bad,0.583,오답
+bad_06,bad,bad_06_person,73,0.63,bad,bad,0.607,정답
+other_04,other,other_04_person,46,0.087,redred,redred,0.725,오답

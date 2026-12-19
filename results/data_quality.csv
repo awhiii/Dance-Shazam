@@ -1,0 +1,25 @@
+﻿video_id,label,split,performer,angle,place,seconds,frames,src_fps,size,pose_rate,lhand_rate,rhand_rate,size_jump_sec,feet_out_sec,use_from,use_to
+neon_01,neon,train,neon_01_person,front,living room,24.3,728,60.0,720x1280,1.0,0.81,0.794,,,0.6,23.8
+neon_02,neon,train,neon_02_person,front,dance studio (MV inset on top),23.6,709,30.0,720x1280,1.0,0.255,0.21,0,,1.5,22.5
+neon_03,neon,val,neon_03_person,front,park path,21.9,657,30.0,720x1280,0.998,0.059,0.213,,,1.0,
+neon_04,neon,test,neon_04_person,front,classroom,22.8,685,30.0,720x1280,1.0,0.461,0.276,,,,22.5
+neon_05,neon,train,neon_05_person,front,open field,22.6,678,30.0,720x1280,1.0,0.37,0.237,,,1.0,22.3
+neon_06,neon,train,neon_06_person,front,indoor hall,22.5,675,30.0,720x1280,0.993,0.344,0.418,,,1.0,22.2
+redred_01,redred,train,redred_01_person,front,rooftop,23.3,699,30.0,720x1280,1.0,0.441,0.451,,,,23.0
+redred_02,redred,train,redred_02_person,front,studio with red lights,20.7,620,30.0,720x1280,1.0,0.421,0.468,0,,1.5,
+redred_03,redred,test,redred_03_person,front,"indoor, concrete wall",19.1,572,30.0,720x1280,1.0,0.563,0.65,,,,
+redred_04,redred,train,redred_04_person,front,living room,24.9,747,30.0,720x1280,0.995,0.225,0.233,,,,24.3
+redred_05,redred,val,redred_05_person,front,metal building,17.8,535,30.0,714x1280,1.0,0.512,0.475,,,,
+redred_06,redred,train,redred_06_person,front,apartment yard,20.8,623,30.0,720x1280,0.981,0.748,0.742,20,,2.2,18.8
+bad_01,bad,train,bad_01_person,front,"studio, purple wall",27.4,822,30.0,720x1280,0.993,0.462,0.359,,,,27.2
+bad_02,bad,train,bad_02_person,front,white studio,25.1,752,30.0,720x1280,0.999,0.545,0.652,,,,
+bad_03,bad,train,bad_03_person,front,"outdoor, hill",36.5,1095,30.0,720x1280,1.0,0.698,0.579,,,,35.2
+bad_04,bad,train,bad_04_person,front,pink room,28.4,853,30.0,720x1280,0.985,0.176,0.218,"20, 22-26",24-26,,24.0
+bad_05,bad,val,bad_05_person,front,street at night,25.6,767,30.0,720x1280,1.0,0.278,0.528,,,,
+bad_06,bad,test,bad_06_person,front,gym hall,37.6,1129,30.0,720x1280,1.0,0.788,0.642,,,,37.1
+other_01,other,train,other_01_person,front,dance studio,14.6,437,60.0,720x1280,1.0,0.769,0.842,,,,
+other_02,other,train,other_02_person,front,stage,15.8,473,24.0,720x1280,1.0,0.658,0.734,14-15,14-15,,13.8
+other_03,other,val,other_03_person,front,"outdoor, park",15.0,450,23.9,720x1280,1.0,0.202,0.222,,,,
+other_04,other,test,other_04_person,front,"indoor, dark wall",25.0,749,30.0,720x1278,1.0,0.51,0.609,,,1.2,
+other_05,other,train,other_05_person,front,"studio, blue light",9.0,270,30.0,720x1280,1.0,0.926,0.83,,,,
+other_06,other,train,other_06_person,front,"stage, red light",20.6,618,30.0,720x1280,1.0,0.33,0.487,18-20,19-20,,18.0

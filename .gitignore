@@ -1,0 +1,18 @@
+# 원본 영상과 데모 영상은 GitHub 에 올리지 않는다 (키포인트만 올림)
+data/raw_videos/*
+demo/*
+!data/raw_videos/.gitkeep
+!demo/.gitkeep
+
+# p2 로 다시 만들 수 있는 파일
+data/dataset/*
+!data/dataset/.gitkeep
+keypoints_upload.zip
+_smoke_tmp/
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+.vscode/

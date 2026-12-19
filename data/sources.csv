@@ -1,0 +1,25 @@
+﻿video_id,label,split,performer,source,start_sec,end_sec,angle,place,note
+neon_01,neon,train,neon_01_person,Neon1.mp4,0.6,23.8,front,living room,start: standing / end: walks to camera
+neon_02,neon,train,neon_02_person,Neon2.mp4,1.5,22.5,front,dance studio (MV inset on top),start: pose jumps to the MV inset face (first 1.3 s) / end: stops
+neon_03,neon,val,neon_03_person,Neon3.mp4,1.0,,front,park path,start: standing
+neon_04,neon,test,neon_04_person,Neon4.mp4,,22.5,front,classroom,end: stops
+neon_05,neon,train,neon_05_person,Neon5.mp4,1.0,22.3,front,open field,start: standing / end: walks off
+neon_06,neon,train,neon_06_person,Neon6.mp4,1.0,22.2,front,indoor hall,start: standing / end: black frame
+redred_01,redred,train,redred_01_person,REDRED1.mp4,,23.0,front,rooftop,end: turns away
+redred_02,redred,train,redred_02_person,REDRED2.mp4,1.5,,front,studio with red lights,start: too close to camera
+redred_03,redred,test,redred_03_person,REDRED3.mp4,,,front,"indoor, concrete wall",
+redred_04,redred,train,redred_04_person,REDRED4.mp4,,24.3,front,living room,"end: stops, black frame"
+redred_05,redred,val,redred_05_person,REDRED5.mp4,,,front,metal building,
+redred_06,redred,train,redred_06_person,REDRED6.mp4,2.2,18.8,front,apartment yard,"start: standing, hands on hips / end: walks to camera"
+bad_01,bad,train,bad_01_person,BAD1.mp4,,27.2,front,"studio, purple wall",end: black frame
+bad_02,bad,train,bad_02_person,BAD2.mp4,,,front,white studio,
+bad_03,bad,train,bad_03_person,BAD3.mp4,,35.2,front,"outdoor, hill",end: walks away
+bad_04,bad,train,bad_04_person,BAD4.mp4,,24.0,front,pink room,end: feet out of frame (too close)
+bad_05,bad,val,bad_05_person,BAD5.mp4,,,front,street at night,
+bad_06,bad,test,bad_06_person,BAD6.mp4,,37.1,front,gym hall,end: walks to camera
+other_01,other,train,other_01_person,기타1.mp4,,,front,dance studio,
+other_02,other,train,other_02_person,기타2.mp4,,13.8,front,stage,end: walks to camera
+other_03,other,val,other_03_person,기타3.mp4,,,front,"outdoor, park",
+other_04,other,test,other_04_person,기타4.mp4,1.2,,front,"indoor, dark wall",start: standing
+other_05,other,train,other_05_person,기타5.mp4,,,front,"studio, blue light",
+other_06,other,train,other_06_person,기타6.mp4,,18.0,front,"stage, red light","end: walks to camera, legs out of frame"

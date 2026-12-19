@@ -1,0 +1,4 @@
+﻿model,setting,test_windows,window_acc,macro_f1,video_acc,tau,video_tau,window_coverage,window_acc_answered,video_correct,video_unknown,video_wrong,videos,recall_neon,recall_redred,recall_bad,recall_other
+baseline,"mlp, D=99",200,0.39,0.3511,0.5,0.5,0.5,0.91,0.3956,1,1,2,4,0.4545,0.2162,0.6301,0.087
+final,"cnn, D=198",200,0.455,0.3765,0.5,0.9,0.4,0.665,0.5489,2,0,2,4,0.3409,0.4324,0.8082,0.0217
+final_hands,"cnn, D=326",200,0.52,0.4575,0.5,0.9,0.4,0.65,0.6,2,1,1,4,0.3636,0.7297,0.7808,0.087

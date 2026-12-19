@@ -1,0 +1,10 @@
+# Python 3.10 ~ 3.12 에서 사용 (검증: Python 3.12.3)
+# mediapipe 0.10.21 은 mp.solutions(교수님 코드와 같은 API)가 들어 있는 버전이며 Python 3.13 은 지원하지 않는다.
+# OpenCV 는 mediapipe 가 함께 설치한다 (opencv-contrib-python). 따로 opencv-python 을 넣지 않는다.
+mediapipe==0.10.21
+numpy<2
+torch>=2.2
+pandas>=2.0
+matplotlib>=3.7
+pytubefix
+imageio-ffmpeg
